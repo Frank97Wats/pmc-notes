@@ -1,5 +1,7 @@
 # BOSH PMC Meeting 2019-MM-DD
 
+## Attendees
+
 ## Agenda
 
 * Announcements
@@ -37,4 +39,6 @@
 
 
 ### vSphere CPI - Yeshwant Babar
+
+### BOSH Windows - A William Martin
 
